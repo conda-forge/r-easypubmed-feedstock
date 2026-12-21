@@ -3,7 +3,7 @@
 
 package:
   name: r-easypubmed
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1a20aca60484e4100736eec6bc6cf6a790ce0576f4177114d70b1599662baa29
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
